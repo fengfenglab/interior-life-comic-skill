@@ -1,4 +1,4 @@
-# Interior Life Comic Skill（室内 3D 效果图 ➔ 2D 治愈生活漫画全流程技能）
+# 3D转漫画 Skill（室内 3D 效果图 ➔ 2D 治愈生活漫画全流程技能）
 
 专为**室内设计师、全案设计工作室、家装自媒体**打造的 AI Agent Skill（兼容 Antigravity / Claude Code / Cursor / Codex）。
 
@@ -55,7 +55,7 @@ interior-life-comic-skill/
 ### 方式 1：一句话让 AI 自动安装（最省事）
 直接在 Antigravity / Claude Code / Cursor 中发这句话：
 ```text
-帮我把 https://github.com/fengfenglab/interior-life-comic-skill 安装到我的本地全局 skills 目录（interior-life-comic）
+帮我把 https://github.com/fengfenglab/interior-life-comic-skill 安装到我的本地全局 skills 目录，技能名叫 3D转漫画
 ```
 
 ### 方式 2：手动克隆到本地 Skills 目录
@@ -75,7 +75,7 @@ interior-life-comic-skill/
 安装好后，**不需要写任何英文提示词**，直接像跟助理聊天一样发图即可：
 
 1. **发第 1 张客厅效果图 + 说明客户人口**
-   > 发图 + 说：`用 interior-life-comic，一对年轻夫妻 + 3 岁女儿`
+   > 发图 + 说：`用 3D转漫画，一对年轻夫妻 + 3 岁女儿`
    > *(或：`单身女性带一只柯基` / `四代同堂，按房间分配人物`)*
 2. **继续发全屋其他房间效果图（可一次发多张）**
    > 发女儿房 + 说：`女儿房，只需要 3 岁女儿`
@@ -83,6 +83,7 @@ interior-life-comic-skill/
    > 发玄关 + 说：`入户玄关，女儿拿着玩具从左往右奔跑，妈妈在后面追`
 3. **一键剪成卡点对比视频 + 生成封面**
    > 说：`把原效果图文件夹里的原图和刚才的 2D 漫画，按玄关→客餐厅→茶室→书房→主卧→儿童房→老人房的顺序剪成 1 分钟内卡点对比视频，再配 3:4 和 4:3 黑金高点击封面`
+   > *(如果封面排版不满意，可让 AI 先出多版 Demo 确认后再渲染，或直接用美图秀秀/醒图/可画自行微调！)*
 
 ---
 
