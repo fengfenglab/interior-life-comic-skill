@@ -1,0 +1,137 @@
+{
+  "presets": {
+    "single_woman_with_dog": {
+      "label": "单身女性 + 一只狗",
+      "description": "都市独立女性与宠物狗的松弛独居生活",
+      "cast": [
+        {
+          "id": "owner_female",
+          "role": "女主人",
+          "appearance": "28-year-old East Asian woman with shoulder-length soft dark brown hair, gentle warm expression, wearing an oversized oatmeal knit cardigan, cream lounge tee, and relaxed light-blue jeans or beige home pants, bare feet or cozy socks"
+        },
+        {
+          "id": "pet_dog",
+          "role": "宠物狗",
+          "appearance": "a cute fluffy golden-and-white Corgi dog with perky ears and a happy expression"
+        }
+      ],
+      "room_action_suggestions": {
+        "living_room": "owner_female lounging comfortably on the sofa reading a book or sipping coffee, pet_dog curled up on the rug or sitting happily beside the sofa",
+        "dining_kitchen": "owner_female preparing brunch or pouring tea at the dining table/kitchen counter, pet_dog waiting playfully nearby on the floor",
+        "bedroom": "owner_female sitting relaxed on the bed reading or stretching in morning light, pet_dog resting near the foot of the bed",
+        "bathroom": "owner_female doing skincare or brushing hair in front of the mirror, pet_dog peeking curiously from the doorway",
+        "balcony_or_study": "owner_female working on a laptop or watering plants peacefully, pet_dog napping in a sunny spot"
+      }
+    },
+    "young_couple_with_cats": {
+      "label": "年轻情侣 + 两只猫（视频同款）",
+      "description": "年轻情侣与两只猫咪的治愈日常",
+      "cast": [
+        {
+          "id": "partner_male",
+          "role": "男主人",
+          "appearance": "29-year-old East Asian man with neat short black hair, warm relaxed smile, wearing a loose sage-gray or light beige long-sleeve lounge shirt and dark navy casual trousers"
+        },
+        {
+          "id": "partner_female",
+          "role": "女主人",
+          "appearance": "27-year-old East Asian woman with long dark brown hair, gentle smile, wearing a soft peach or off-white knit sweater and comfortable denim or cream lounge pants"
+        },
+        {
+          "id": "cat_tabby",
+          "role": "花猫",
+          "appearance": "a cute calico-and-tabby cat with soft white paws"
+        },
+        {
+          "id": "cat_orange",
+          "role": "橘猫",
+          "appearance": "a chubby warm orange ginger tabby cat"
+        }
+      ],
+      "room_action_suggestions": {
+        "living_room": "partner_male and partner_female sitting together on the sofa chatting and relaxing, cat_orange napping on the sofa cushion, cat_tabby strolling on the rug",
+        "dining_kitchen": "partner_male cooking or pouring drinks at the island, partner_female seated at the dining table smiling, cats watching curiously nearby",
+        "bedroom": "partner_female sitting on the bed reading, partner_male sitting beside her chatting or handing her a glass of warm water, cats resting on the rug or peeking nearby",
+        "bathroom": "partner_female tying her hair in front of the mirror, partner_male holding a towel ready to wash up, cats sitting calmly by the floor edge"
+      }
+    },
+    "family_of_three": {
+      "label": "三口之家（夫妻 + 孩子）",
+      "description": "年轻父母与学龄前/小学孩子的温馨亲子日常",
+      "cast": [
+        {
+          "id": "father",
+          "role": "爸爸",
+          "appearance": "34-year-old East Asian man with short black hair, gentle smile, wearing a soft olive-green cotton shirt and khaki casual pants"
+        },
+        {
+          "id": "mother",
+          "role": "妈妈",
+          "appearance": "32-year-old East Asian woman with hair tied in a low messy bun, warm smile, wearing a cream cardigan and muted blue wide-leg lounge pants"
+        },
+        {
+          "id": "child",
+          "role": "孩子",
+          "appearance": "6-year-old East Asian child with short fluffy black hair, cheerful expression, wearing a warm mustard-yellow striped t-shirt and soft denim overalls"
+        }
+      ],
+      "room_action_suggestions": {
+        "living_room": "father and mother relaxing on the sofa watching warmly while child plays with wooden blocks or draws on the rug",
+        "dining_kitchen": "mother bringing fruit/snacks to the dining table while father helps child sit and eat happily",
+        "master_bedroom": "father and mother chatting peacefully on the bed or reading together",
+        "kids_room": "mother reading a picture book with child on the bed or floor mat",
+        "bathroom": "father helping child brush teeth in front of the vanity mirror"
+      }
+    },
+    "four_generations": {
+      "label": "四代同堂（大家庭按空间分镜）",
+      "description": "曾祖辈、祖辈、中年夫妻与孩子的和睦四代同堂；严格按空间分配出场人数，单张图控制在 1-6 人避免拥挤",
+      "cast": [
+        {
+          "id": "great_grandpa",
+          "role": "太爷爷",
+          "appearance": "82-year-old kind East Asian great-grandfather with white hair, thin round glasses, wearing a warm dark-brown knitted vest over a light beige shirt and loose gray trousers"
+        },
+        {
+          "id": "great_grandma",
+          "role": "太奶奶",
+          "appearance": "80-year-old gentle East Asian great-grandmother with neatly combed silver hair in a low bun, wearing a soft dusty-rose quilted cardigan and dark comfortable trousers"
+        },
+        {
+          "id": "grandpa",
+          "role": "爷爷",
+          "appearance": "60-year-old warm East Asian grandfather with salt-and-pepper short hair, wearing a muted navy polo shirt and khaki trousers"
+        },
+        {
+          "id": "grandma",
+          "role": "奶奶",
+          "appearance": "58-year-old cheerful East Asian grandmother with short wavy dark hair, wearing a soft sage-green knit top and cream casual pants"
+        },
+        {
+          "id": "father",
+          "role": "男主人（爸爸）",
+          "appearance": "35-year-old East Asian man with neat short black hair, wearing an off-white cotton long-sleeve shirt and charcoal casual pants"
+        },
+        {
+          "id": "mother",
+          "role": "女主人（妈妈）",
+          "appearance": "33-year-old East Asian woman with shoulder-length dark brown hair, wearing a warm camel sweater and light-blue relaxed jeans"
+        },
+        {
+          "id": "child",
+          "role": "孩子",
+          "appearance": "6-year-old East Asian child with bright smile, wearing a soft sky-blue sweatshirt and beige casual pants"
+        }
+      ],
+      "room_action_suggestions": {
+        "living_room_main": "Max 5-6 people: great_grandpa and great_grandma seated warmly on the main sofa sipping tea and smiling, grandma chatting beside them, father and child playing together on the rug in front of the coffee table",
+        "dining_kitchen": "Max 4-5 people: mother and grandma preparing dishes and placing fruit on the dining table, grandpa pouring tea, child happily waiting at the table",
+        "elder_bedroom": "2 people: great_grandpa reading a newspaper or book in natural light, great_grandma sitting calmly on the bed chatting or folding a soft blanket",
+        "parents_bedroom": "2 people: grandpa and grandma relaxing peacefully in the bedroom, one reading and one sipping warm tea",
+        "master_bedroom": "2 people: father and mother winding down peacefully on the bed chatting",
+        "kids_room": "2 people: child drawing or building blocks at the desk/rug while grandma or mother smiles and accompanies nearby",
+        "bathroom": "1-2 people: mother helping child wash hands or brush teeth cleanly in front of the mirror"
+      }
+    }
+  }
+}
